@@ -1,3 +1,14 @@
+## 🛠 Project Setup
+
+This project is a fork of the original "Baby Tools Shop" repository.
+
+The following steps were taken:
+
+1. The repository was forked into my GitHub account.
+2. The project was cloned locally using:
+   ```bash
+   git clone https://github.com/Gosia2024/baby-tools-shop.git
+
 # E-Commerce Project For Baby Tools
 
 ### TECHNOLOGIES
